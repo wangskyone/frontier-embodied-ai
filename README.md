@@ -78,6 +78,9 @@ evaluation setting so that interactive-world results remain distinct from robot 
 
 ## Papers
 
+**2026-11-17 update:** Added PEAR / RURL (Embodied Agentic RL) and TelePhysica
+(Code World Model) after manual review. See the [source record](SOURCES.md#accepted-additions-2026-11-17).
+
 **2026-11-06 update:** Added the three papers accepted from the November 5 review
 batch: D-Skill, Physical Experience Builds Continual Spatial World Models, and PyRUA-DataFarm.
 
@@ -106,6 +109,7 @@ harness evolution and distillation alone are not labeled as RL.
 
 | Date | Paper | Title | Links | Learning Mechanism |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-11 | **PEAR / RURL** | Training Reasoning Models in Simulation to Natively Use Real Robots | [Paper](https://arxiv.org/abs/2611.18562) · [Project](https://mit-han-lab.github.io/pear-blog/) · [Code](https://github.com/mit-han-lab/pear) | **Agentic RL:** trains a 27B reasoning policy through multi-turn simulated robot interaction without demonstrations, then deploys fixed weights through end-effector pose commands and robot-specific IK/control. Evaluated on simulated benchmarks and 30 real dual-arm YAM trials across pickup and block alignment. |
 | 2026-10 | **TinyAstral** | TinyAstral: Transferring Self-Evolving Harnesses to Tiny Generalist Manipulation Agents | [Paper](https://arxiv.org/abs/2610.41216) · [Project](https://garfield-kh.github.io/TinyAstral/) · [Code](https://github.com/Garfield-kh/TinyAstral) | **Harness evolution + distillation:** evolves tools, feedback, memory, and recovery around a frozen teacher, then trains compact students on teacher traces in the fixed harness; evaluated in simulation, with offline real-robot data as auxiliary supervision. |
 | 2026-10 | **CaPtain** | CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents | [Paper](https://arxiv.org/abs/2610.40799) · [Project](https://waltstephen.github.io/captain/) · [Code](https://github.com/waltstephen/CaPtain) | **Agentic RL:** SFT followed by multi-turn RL trains a code-writing VLM inside a robot harness; a privileged physical critic assigns request-level credit during training. Evaluated on manipulation benchmarks and physical hardware after simulation-only adaptation. |
 | 2026-10 | **ZAP** | Pretraining Knows What, Simulation Teaches How: Compositional Generalization in a Sim-Trained Robot Agent | [Paper](https://arxiv.org/abs/2610.35817) · [Project](https://zero-real.github.io/) | **Agentic RL:** trains a tool-using VLM with SFT on its own successful simulated traces and GRPO, then deploys fixed weights on real bimanual robots and an unseen Franka embodiment; uses no real-robot demonstrations during training. |
@@ -177,6 +181,7 @@ and using executable models for planning or visual simulation.
 
 | Date | Paper | Title | Links | Modeling Mechanism & Setting |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-11 | **TelePhysica** | TelePhysica: Agentic Reconstruction of Physically Interactive Scenes | [Paper](https://arxiv.org/abs/2611.18078) | Builds procedural meshes and declarative physical models from a photograph, verifies geometry and gravitational equilibrium, and executes rigid, articulated, cloth, and solid dynamics for force interventions and video conditioning. Evaluated on a 100-scene reconstruction benchmark and simulated interactions; no physical-robot validation. |
 | 2026-11 | **PyRUA-DataFarm** | PyRUA-DataFarm: LLM Agent as a Cost-Efficient Teleoperator for Real-Ready Robot Data | [Paper](https://arxiv.org/abs/2611.05320) · [Project](https://dagroup-pku.github.io/PyRUA-Lean/DataFarm) · [Code](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/DataFarm) | Compiles a calibration episode into an executable simulation task, expert controller, and success judge. Simulation supplies states and action labels while a video model renders observations, evaluated through policy training and five real bimanual tasks. |
 | 2026-10 | **AgentGarten** | AgentGarten: Code Worlds for Evolving Agents | [Paper](https://arxiv.org/abs/2610.12374) · [Project](https://mirros-lab.github.io/agent-garten) | Combines program-defined simulation state and interaction rules with a shared neural renderer, enabling agents to practice in interactive code worlds and refine inherited playbooks. |
 | 2026-10 | **Memento 3** | Memento 3: Model-Based Recursive Self-Improvement through Reflective Rulebooks | [Paper](https://arxiv.org/abs/2610.11794) | Compiles revisable rulebooks into executable world models and accepts updates after fidelity checks and transition replay; evaluated on ARC-AGI-3 and Atari Pong with a frozen LLM. |

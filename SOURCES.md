@@ -1,5 +1,31 @@
 # Paper selection and sources
 
+## Accepted additions: 2026-11-17
+
+The maintainer accepted ICL-1 (PEAR / RURL) and CWM-1 (TelePhysica) from the
+November 17 review batch. Other candidates remain pending.
+
+| Direction | First submission | Latest version reviewed | Paper | Primary evidence and official resources |
+| :--- | :--- | :--- | :--- | :--- |
+| ICL / Embodied Agentic RL | 2026-11-13 | v1, 2026-11-13 | [Training Reasoning Models in Simulation to Natively Use Real Robots](https://arxiv.org/abs/2611.18562) | [Method and experiments](https://arxiv.org/html/2611.18562v1) · [Project](https://mit-han-lab.github.io/pear-blog/) · [Code](https://github.com/mit-han-lab/pear) |
+| CWM | 2026-11-13 | v1, 2026-11-13 | [TelePhysica: Agentic Reconstruction of Physically Interactive Scenes](https://arxiv.org/abs/2611.18078) | [Method and experiments](https://arxiv.org/html/2611.18078v1) |
+
+- **PEAR / RURL:** GRPO-style robot-use RL updates the reasoning policy in LIBERO
+  and RoboDojo simulation; deployment uses fixed weights with inverse kinematics
+  and robot controllers. Training uses no demonstrations or real-robot data.
+  The final model succeeds in 18 of 30 real dual-arm YAM trials across pickup and
+  block alignment. These two task families and prompt-dependent performance limit
+  the breadth of the hardware evidence. The official repository provides training
+  and deployment infrastructure; its README and project page were verified.
+- **TelePhysica:** Procedural geometry and declarative physical models compile into
+  executable dynamics with persistent state and force interventions. Of 100 scenes,
+  81% pass equilibrium verification, while 49% pass the five-second interactive
+  force-rollout check. This is reconstruction and simulation evidence, not physical
+  robot validation or proof of recovering true material parameters. The paper is
+  marked ongoing work. Its author-linked homepage, `https://interactive4d.vercel.app/`,
+  returned a redirect error and timed out during the November 17 check; no code
+  release was verified. The entry therefore links the verified arXiv paper only.
+
 ## Accepted additions: 2026-11-06
 
 The maintainer accepted ICL-1, RSI-1, and CWM-1 from the November 5 review batch.
