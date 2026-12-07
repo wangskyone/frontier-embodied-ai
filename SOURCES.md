@@ -1,5 +1,20 @@
 # Paper selection and sources
 
+## Accepted additions: 2026-12-07
+
+The maintainer accepted Entangle (2026-12-07-ICL-1) from the December 7 review batch.
+
+| Direction | First submission | Latest version reviewed | Paper | Primary evidence and official resources |
+| :--- | :--- | :--- | :--- | :--- |
+| ICL | 2026-11-21 | v2, 2026-11-25 | [Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts](https://arxiv.org/abs/2611.28732) | [Method and experiments](https://arxiv.org/html/2611.28732v2) · [Project](https://entangle-robotics.github.io/) · [Inference code](https://github.com/shengshu-ai/Motubrain-2.0) |
+
+- Training pairs robot trajectories with time-aligned human video and contrasts
+  different executions of the same task. A single human video conditions the
+  frozen policy at inference. The paper reports a mean score of 83.5/100 on six
+  unseen Astribot S1 tasks and 69.5% mean success on seven unseen RoboTwin tasks.
+  The official project links the Motubrain 2.0 inference repository. Its
+  Entangle checkpoint link returned HTTP 401 without authentication on December 7.
+
 ## Accepted additions: 2026-11-17
 
 The maintainer accepted ICL-1 (PEAR / RURL) and CWM-1 (TelePhysica) from the

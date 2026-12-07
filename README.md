@@ -78,6 +78,9 @@ evaluation setting so that interactive-world results remain distinct from robot 
 
 ## Papers
 
+**2026-12-07 update:** Added Entangle (ICL) after manual review. See the
+[source record](SOURCES.md#accepted-additions-2026-12-07).
+
 **2026-11-17 update:** Added PEAR / RURL (Embodied Agentic RL) and TelePhysica
 (Code World Model) after manual review. See the [source record](SOURCES.md#accepted-additions-2026-11-17).
 
@@ -109,6 +112,7 @@ harness evolution and distillation alone are not labeled as RL.
 
 | Date | Paper | Title | Links | Learning Mechanism |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-11 | **Entangle** | Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts | [Paper](https://arxiv.org/abs/2611.28732) · [Project](https://entangle-robotics.github.io/) · [Inference code](https://github.com/shengshu-ai/Motubrain-2.0) | **ICL:** trains a world-action model on temporally aligned human–robot examples with a within-task contrastive objective. At inference, fixed weights use one human demonstration video to specify an unseen task. Evaluated on an Astribot S1 and in RoboTwin simulation. |
 | 2026-11 | **PEAR / RURL** | Training Reasoning Models in Simulation to Natively Use Real Robots | [Paper](https://arxiv.org/abs/2611.18562) · [Project](https://mit-han-lab.github.io/pear-blog/) · [Code](https://github.com/mit-han-lab/pear) | **Agentic RL:** trains a 27B reasoning policy through multi-turn simulated robot interaction without demonstrations, then deploys fixed weights through end-effector pose commands and robot-specific IK/control. Evaluated on simulated benchmarks and 30 real dual-arm YAM trials across pickup and block alignment. |
 | 2026-10 | **TinyAstral** | TinyAstral: Transferring Self-Evolving Harnesses to Tiny Generalist Manipulation Agents | [Paper](https://arxiv.org/abs/2610.41216) · [Project](https://garfield-kh.github.io/TinyAstral/) · [Code](https://github.com/Garfield-kh/TinyAstral) | **Harness evolution + distillation:** evolves tools, feedback, memory, and recovery around a frozen teacher, then trains compact students on teacher traces in the fixed harness; evaluated in simulation, with offline real-robot data as auxiliary supervision. |
 | 2026-10 | **CaPtain** | CaPtain: A Pipeline for Post-Training Code-as-Policy Robot Agents | [Paper](https://arxiv.org/abs/2610.40799) · [Project](https://waltstephen.github.io/captain/) · [Code](https://github.com/waltstephen/CaPtain) | **Agentic RL:** SFT followed by multi-turn RL trains a code-writing VLM inside a robot harness; a privileged physical critic assigns request-level credit during training. Evaluated on manipulation benchmarks and physical hardware after simulation-only adaptation. |
